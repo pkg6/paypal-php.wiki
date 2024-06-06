@@ -1,7 +1,3 @@
-
-
-
-
 # Configuration
 
 ```
@@ -525,8 +521,3 @@ https://developer.paypal.com/docs/api/customer-disputes/v1/#disputes_list
 $disputes = $client->listDisputes();
 ```
 
-
-
-# Thank Link
-
-https://github.com/srmklive/laravel-paypal
