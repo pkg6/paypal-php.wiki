@@ -510,3 +510,14 @@ https://developer.paypal.com/docs/api/customer-disputes/v1/#disputes_list
 $disputes = $client->listDisputes();
 ```
 
+# Integrate Log in with PayPal with Identity API
+
+Log in with PayPal uses the Identity API to enable users to create an account for your website or app and log in using their PayPal credentials. If users already have an account for your website or app, they can link their account to their PayPal account.
+
+~~~
+$url = $client->oAuth2GenerateURL();
+
+//Get userinfo
+$client->oAuth2GetUserByCode($code)
+~~~
+
